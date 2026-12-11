@@ -112,6 +112,13 @@ foreground — so a rule set copied in part would leave most code uncoloured. Th
 `syntax` block is what ttt's classifier paints from, and every slot in it is
 pinned to the palette by the tests.
 
+ttt 2.0 added four theme keys, and all four are set here rather than left to
+ttt's fallbacks: `editor.debugBreakpoint` and `editor.debugExecution` take the
+palette's danger and warning hues (ttt would use a generic red and gold),
+`borderHover` sits halfway between `border` and `borderActive` instead of
+drawing a full accent outline, and `editor.indentGuideActive` carries the blend
+ttt would otherwise derive from `indentGuide`.
+
 **Ghostty** — copy `terminal/ghostty/*` into Ghostty's `themes` directory and
 select the pair:
 
@@ -206,4 +213,5 @@ or block still disagrees with the palette.
 - **ttt's light UI markers are dim.** They come from Beautiful UI's light theme,
   where the `warning` marker is `e19d18` (2.32:1 on white) and input actions use
   the function blue (3.21:1). They are small glyphs whose colour carries the
-  meaning; the floors in `spec.py` pin them so they cannot slide further.
+  meaning; the floors in `spec.py` pin them so they cannot slide further. The
+  debugger's execution marker reuses that warning rather than ttt's gold.

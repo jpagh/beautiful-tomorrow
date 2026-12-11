@@ -24,6 +24,9 @@
   "borderActive": {
     "fg": "#81a2be"
   },
+  "borderHover": {
+    "fg": "#637482"
+  },
   "statusBar": {
     "fg": "#d2d2d2",
     "bg": "#1d1d1d"
@@ -72,11 +75,20 @@
     }
   },
   "editor": {
+    "debugBreakpoint": {
+      "fg": "#f4878a"
+    },
+    "debugExecution": {
+      "fg": "#ffd278"
+    },
     "lineNumber": {
       "fg": "#4a4c4d"
     },
     "indentGuide": {
       "fg": "#303233"
+    },
+    "indentGuideActive": {
+      "fg": "#737675"
     },
     "activeLine": {
       "bg": "#282a2e"
