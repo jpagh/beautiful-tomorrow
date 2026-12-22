@@ -210,8 +210,8 @@ or block still disagrees with the palette.
   variant only.
 - **Giallo has no selection colour.** Its selection background comes from VS Code's
   own values, not from this palette.
-- **ttt's light UI markers are dim.** They come from Beautiful UI's light theme,
-  where the `warning` marker is `e19d18` (2.32:1 on white) and input actions use
-  the function blue (3.21:1). They are small glyphs whose colour carries the
-  meaning; the floors in `spec.py` pin them so they cannot slide further. The
-  debugger's execution marker reuses that warning rather than ttt's gold.
+- **ttt's light Find controls** use the diagnostic blue (`4c7393`) on white.
+  The input background matches the default so the spaces around `Aa` and `.*`
+  blend into the row even when an action switches to the default style.
+- **ttt's light warning marker** keeps Beautiful UI's `e19d18` (2.32:1 on white).
+  The debugger's execution marker reuses that warning rather than ttt's gold.

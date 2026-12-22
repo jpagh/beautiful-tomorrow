@@ -19,7 +19,7 @@
     "fg": "#946ca1"
   },
   "border": {
-    "fg": "#cccccc"
+    "fg": "#a5a5a5"
   },
   "borderActive": {
     "fg": "#5884a9"
@@ -38,7 +38,7 @@
   "tabs": {
     "active": {
       "fg": "#282a2e",
-      "bg": "#ededed",
+      "bg": "#ffffff",
       "bold": true
     },
     "inactive": {
@@ -82,7 +82,7 @@
       "fg": "#e19d18"
     },
     "lineNumber": {
-      "fg": "#cccccc"
+      "fg": "#959795"
     },
     "indentGuide": {
       "fg": "#e9e9e9"
@@ -152,13 +152,13 @@
   "input": {
     "item": {
       "fg": "#282a2e",
-      "bg": "#e7e7e7"
+      "bg": "#ffffff"
     },
     "placeholder": {
       "fg": "#757775"
     },
     "action": {
-      "fg": "#5884a9"
+      "fg": "#4c7393"
     }
   },
   "button": {
